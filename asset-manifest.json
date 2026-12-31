@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/morning-essay/static/css/main.ed99781a.css",
-    "main.js": "/morning-essay/static/js/main.1ac93620.js",
+    "main.css": "/morning-essay/static/css/main.e4922578.css",
+    "main.js": "/morning-essay/static/js/main.ea3e6eea.js",
     "index.html": "/morning-essay/index.html",
-    "main.ed99781a.css.map": "/morning-essay/static/css/main.ed99781a.css.map",
-    "main.1ac93620.js.map": "/morning-essay/static/js/main.1ac93620.js.map"
+    "main.e4922578.css.map": "/morning-essay/static/css/main.e4922578.css.map",
+    "main.ea3e6eea.js.map": "/morning-essay/static/js/main.ea3e6eea.js.map"
   },
   "entrypoints": [
-    "static/css/main.ed99781a.css",
-    "static/js/main.1ac93620.js"
+    "static/css/main.e4922578.css",
+    "static/js/main.ea3e6eea.js"
   ]
 }
