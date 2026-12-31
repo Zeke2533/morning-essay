@@ -10,7 +10,7 @@ function PostDetail() {
   const bookmarkedItems = useSelector((state) => state.bookmarks.items);
 
   useEffect(() => {
-    fetch('/db/posts.json')
+    fetch(`${process.env.PUBLIC_URL}/db/posts.json`)
       .then((res) => res.json())
       .then((data) => {
         const foundPost = data.find((item) => String(item.id) === id);
