@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/morning-essay/static/css/main.ed99781a.css",
+    "main.js": "/morning-essay/static/js/main.2dc1a458.js",
+    "index.html": "/morning-essay/index.html",
+    "main.ed99781a.css.map": "/morning-essay/static/css/main.ed99781a.css.map",
+    "main.2dc1a458.js.map": "/morning-essay/static/js/main.2dc1a458.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ed99781a.css",
+    "static/js/main.2dc1a458.js"
+  ]
+}
