@@ -2,7 +2,7 @@
   "name": "morning-essay",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://Zeke2533!.github.io/morning-essay",
+  "homepage": "https://Zeke2533.github.io/morning-essay",
   "dependencies": {
     "@reduxjs/toolkit": "^2.17.0",
     "@testing-library/dom": "^10.4.2",
