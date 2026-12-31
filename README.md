@@ -1,70 +1,39 @@
-# Getting Started with Create React App
+# Morning Essay — 사유와 묵상을 기록하는 웹 에세이 아카이브
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+SPA 기반의 개인 에세이·묵상 블로그 포트폴리오 프로젝트입니다.  
+`public/db/posts.json`의 로컬 JSON 데이터를 활용해 총 20편의 글을 4개 카테고리로 구조화하고, React Router v6와 Redux Toolkit으로 라우팅·필터링·검색·북마크 기능을 구현했습니다.
 
-## Available Scripts
+## 데모 페이지
+- **Live Demo:** https://Zeke2533.github.io/morning-essay
 
-In the project directory, you can run:
+## 주요 기능
+- **에세이 아카이빙 (20편):** `일상의 묵상`, `신학·인문`, `내러티브`, `공동체·사역` 4개 카테고리 기반 JSON 데이터 연동
+- **카테고리 필터링 & 통합 검색:** 카테고리 탭 전환 및 제목·요약·본문·태그 실시간 검색
+- **상세 읽기 페이지 (`useParams`):** URL 파라미터 기반 동적 라우팅 (`/post/:id`), 줄바꿈(`pre-line`) 및 태그 렌더링
+- **북마크 & 영속화 (`Redux Toolkit` + `localStorage`):** 관심 글 북마크 토글, 전용 모아보기 페이지(`/bookmarks`), 새로고침 및 재접속 후에도 데이터 유지
 
-### `npm start`
+## 기술 스택
+| 구분 | 기술 구성 |
+| :--- | :--- |
+| Frontend | React, React Router v6, Redux Toolkit, React-Redux |
+| Style | CSS (`Noto Serif KR` / `Noto Sans KR` 기반 에세이 레이아웃) |
+| Data & Storage | Local JSON (`public/db/posts.json`), `localStorage` |
+| Deployment | GitHub Pages (`gh-pages`) |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 폴더 구조
+```text
+morning-essay/
+├── public/
+│   └── db/
+│       └── posts.json          # 20편의 에세이 JSON 데이터
+└── src/
+    ├── App.js                  # HashRouter 기반 라우팅
+    ├── index.js                # Redux Provider 연결
+    ├── index.css               # 브런치스토리 감성 스타일시트
+    ├── store/
+    │   ├── store.js            # Redux 스토어 설정
+    │   └── bookmarkSlice.js    # 북마크 토글 및 localStorage 동기화
+    └── pages/
+        ├── Home.jsx            # 메인 목록, 카테고리 필터, 통합 검색
+        ├── PostDetail.jsx      # 상세 읽기 및 북마크 토글
+        └── Bookmarks.jsx       # 북마크 모아보기 페이지
