@@ -93,13 +93,26 @@ function Home() {
               className="post-card-link"
             >
               <article className="post-card">
-                <span className="post-category">{post.category}</span>
-                <h2 className="post-title">{post.title}</h2>
-                <p className="post-summary">{post.summary}</p>
-                <div className="post-meta">
-                  {post.date} · {post.readTime}
-                </div>
-              </article>
+  <div className="post-card-text">
+    <span className="post-category">{post.category}</span>
+    <h2 className="post-title">{post.title}</h2>
+    <p className="post-summary">{post.summary}</p>
+    <div className="post-meta">
+      {post.date} · {post.readTime}
+    </div>
+  </div>
+  {post.image && (
+    <img
+      src={
+        post.image.startsWith('http')
+          ? post.image
+          : `${process.env.PUBLIC_URL}${post.image}`
+      }
+      alt={post.title}
+      className="post-thumbnail"
+    />
+  )}
+</article>
             </Link>
           ))
         )}

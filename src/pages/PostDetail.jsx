@@ -72,6 +72,23 @@ function PostDetail() {
             whiteSpace: 'pre-line',
           }}
         >
+          {post.image && (
+  <img
+    src={
+      post.image.startsWith('http')
+        ? post.image
+        : `${process.env.PUBLIC_URL}${post.image}`
+    }
+    alt={post.title}
+    style={{
+      width: '100%',
+      maxHeight: '420px',
+      objectFit: 'cover',
+      borderRadius: '10px',
+      marginTop: '24px',
+    }}
+  />
+)}
           {post.content}
         </div>
 

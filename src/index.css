@@ -141,12 +141,27 @@ body {
 }
 
 .post-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
   padding: 28px 12px;
   border-bottom: 1px solid #f2f2f2;
   transition: background-color 0.2s ease, transform 0.2s ease;
   border-radius: 8px;
 }
 
+.post-card-text {
+  flex: 1;
+}
+
+.post-thumbnail {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
 .post-card:hover {
   background-color: #fafafa;
   transform: translateX(4px);
